@@ -1,0 +1,32 @@
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Personal Settings (don't commit actual settings, only examples)
+.claude/settings.local.json
+.claude.json
+
+# Logs and Cache
+*.log
+.claude/history.jsonl
+.claude/stats-cache.json
+.claude/debug/
+.claude/file-history/
+.claude/plans/
+.claude/projects/
+.claude/shell-snapshots/
+.claude/todos/
+
+# User-specific mode settings
+.claude/mode
+
+# Temporary files
+*.tmp
+*.bak
